@@ -24,6 +24,12 @@ npm test           # rule tests
 
 Demo sign-in: pick a demo member on the sign-in screen (details come from the `members` tab).
 
+## Publish
+
+Hosted on GitHub Pages from the `gh-pages` branch: https://cohan-ui.github.io/member_PoC/
+
+`scripts/deploy.sh` builds the app and pushes `dist/` to `gh-pages`. It reads the sheet endpoint from `.env.production.local` (not committed). The endpoint URL is visible in the published code, so the sheet must only ever hold dummy data.
+
 ## Data
 
 - `data/cbhs-dummy-data.xlsx` is the source workbook. One tab is one table; see its README tab.

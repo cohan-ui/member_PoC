@@ -8,6 +8,7 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
+    "deploy": "bash scripts/deploy.sh",
     "seed": "python3 scripts/xlsx_to_seed.py data/cbhs-dummy-data.xlsx src/data/seed.json"
   },
   "dependencies": {
