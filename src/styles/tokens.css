@@ -1,0 +1,38 @@
+/* Design tokens taken from the Figma file "AI Day CBHS Members Centre" (variables and styles). */
+:root {
+  --bg-page: #fbfbfb;
+  --bg-primary: #ffffff;
+  --bg-secondary: #f2f2f1;
+  --bg-tertiary: #e5e5e3;
+  --bg-inverse: #1e1e1e;
+  --cbhs-yellow: #ffcc00;
+  --content-primary: #1e1e1e;
+  --content-secondary: #6f6f6f; /* Figma: #787878. Darkened slightly to meet 4.5:1 contrast on white. */
+  --content-disabled: #bebeb9;
+  --content-link: #1a7d9b;
+  --content-warning: #b75e00;   /* Figma: #f79009 fails contrast as text; the border keeps the Figma value. */
+  --content-danger: #d92d20;
+  --border-primary: #ebebeb;
+  --border-warning: #f79009;
+
+  --radius-xs: 8px;
+  --radius-s: 16px;
+  --radius-m: 24px;
+  --radius-l: 32px;
+  --radius-full: 999px;
+
+  --font: "Mulish Variable", "Mulish", system-ui, sans-serif;
+  --text-xs: 0.75rem;   /* 12 / 18 */
+  --text-sm: 0.875rem;  /* 14 / 20 */
+  --text-md: 1rem;      /* 16 / 24 */
+  --text-lg: 1.125rem;  /* 18 / 28 */
+  --text-xl: 1.25rem;   /* 20 / 30 */
+  --display-xs: 1.5rem; /* 24 / 36 */
+  --display-md: 2.5rem; /* 40 / 52 */
+
+  --shadow-alert: 1px 1px 1px #c4c4c41a, 2px 4px 2px #c4c4c417, 5px 8px 3px #c4c4c40d;
+  --app-width: 393px;   /* Figma breakpoint/s */
+  --tabbar-h: 66px;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --safe-t: env(safe-area-inset-top, 0px);
+}
