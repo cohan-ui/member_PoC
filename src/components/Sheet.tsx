@@ -9,11 +9,11 @@ export function Sheet({ open, onClose, label, title, children }: { open: boolean
   useEffect(() => {
     if (!open) return;
     lastFocus.current = document.activeElement;
-    document.body.style.overflow = "hidden";
+    document.documentElement.classList.add("is-locked");
     const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") onClose(); };
     window.addEventListener("keydown", onKey);
     return () => {
-      document.body.style.overflow = "";
+      document.documentElement.classList.remove("is-locked");
       window.removeEventListener("keydown", onKey);
       (lastFocus.current as HTMLElement | null)?.focus?.();
     };

@@ -1,5 +1,8 @@
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+/* Always reserve the scrollbar's width so the centred column never jumps sideways when a sheet
+   locks scrolling or a short page has no scrollbar. */
+html { -webkit-text-size-adjust: 100%; scrollbar-gutter: stable; overflow-y: scroll; }
+html.is-locked { overflow: hidden; }
 body { margin: 0; background: #e9e9e7; color: var(--content-primary); font-family: var(--font); font-size: var(--text-md); line-height: 1.5; -webkit-font-smoothing: antialiased; }
 h1, h2, h3, p, ul { margin: 0; padding: 0; }
 ul { list-style: none; }

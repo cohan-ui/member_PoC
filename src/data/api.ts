@@ -35,6 +35,9 @@ function writeLocal(db: Db) {
   try { localStorage.setItem(LOCAL_KEY, JSON.stringify(db)); } catch { /* ignore */ }
 }
 
+/** Bundled data, used when the spreadsheet cannot be reached. */
+export const loadLocalDb = (): Db => normalise(readLocal());
+
 export async function loadDb(): Promise<Db> {
   if (!API_URL) return normalise(readLocal());
   const res = await fetch(API_URL);

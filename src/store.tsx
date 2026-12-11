@@ -1,5 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
-import { appendRow, loadDb } from "./data/api";
+import { appendRow, loadDb, loadLocalDb } from "./data/api";
 import type { Db, Dismissal, Member } from "./data/types";
 
 interface Store {
@@ -22,7 +22,13 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const [error, setError] = useState<string | null>(null);
   const [memberId, setMemberId] = useState<string | null>(getSession);
 
-  useEffect(() => { loadDb().then(setDb).catch((e) => setError(String(e.message ?? e))); }, []);
+  useEffect(() => {
+    loadDb().then(setDb).catch(() => {
+      // Keep the prototype usable if the sheet is unreachable, and say so.
+      setDb(loadLocalDb());
+      setError("Couldn’t reach the Google Sheet. Showing built-in sample data.");
+    });
+  }, []);
 
   const member = useMemo(() => db?.members.find((m) => m.member_id === memberId) ?? null, [db, memberId]);
 
