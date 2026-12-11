@@ -1,4 +1,4 @@
-/* Design tokens taken from the Figma file "AI Day CBHS Members Centre" (variables and styles). */
+/* Design tokens from "CBHS MC - Design system v1.0" (semantic colour variables) and the UI files (type, radius). */
 :root {
   --bg-page: #fbfbfb;
   --bg-primary: #ffffff;
@@ -7,11 +7,20 @@
   --bg-inverse: #1e1e1e;
   --cbhs-yellow: #ffcc00;
   --content-primary: #1e1e1e;
-  --content-secondary: #6f6f6f; /* Figma: #787878. Darkened slightly to meet 4.5:1 contrast on white. */
+  --content-secondary: #707070; /* Semantic/Content/DarkGrey. Content/Secondary (#787878) falls short of 4.5:1 on white. */
   --content-disabled: #bebeb9;
   --content-link: #1a7d9b;
-  --content-warning: #b75e00;   /* Figma: #f79009 fails contrast as text; the border keeps the Figma value. */
-  --content-danger: #d92d20;
+  --content-warning: #b75e00;   /* Darker than Content/WarningBold (#c67307), which is 3.5:1 on white. */
+  --content-danger: #c0362d;    /* Semantic/Content/ErrorBold */
+  --content-success: #009418;   /* Semantic/Content/SuccessBold */
+  --content-link-hover: #145e74;
+  --content-tertiary: #a5a5a5;
+  --bg-error-subtle: #f9b4af;
+  --bg-warning-subtle: #fcd39d;
+  --bg-success-subtle: #99e3a5;
+  --border-error: #f04438;
+  --border-success: #00b91e;
+  --border-brand: #1e1e1e;
   --border-primary: #ebebeb;
   --border-warning: #f79009;
 
