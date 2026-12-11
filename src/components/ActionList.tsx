@@ -5,7 +5,7 @@ import { Icon, Sun } from "./Icon";
 export function ClaimButton({ onNavigate }: { onNavigate(): void }) {
   return (
     <Link to="/claim" className="claim-btn" onClick={onNavigate}>
-      <Sun size={32} /> Make a claim
+      <Sun size={48} /> Make a claim
     </Link>
   );
 }

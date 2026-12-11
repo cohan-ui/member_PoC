@@ -146,7 +146,7 @@
    "limit_type": "Per person",
    "annual_limit": 500,
    "used_amount": 450,
-   "remaining_amount": 50,
+   "remaining_amount": null,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -160,7 +160,7 @@
    "limit_type": "Per person",
    "annual_limit": 500,
    "used_amount": 50,
-   "remaining_amount": 450,
+   "remaining_amount": null,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -174,7 +174,7 @@
    "limit_type": "Per person",
    "annual_limit": 300,
    "used_amount": 0,
-   "remaining_amount": 300,
+   "remaining_amount": null,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -188,7 +188,7 @@
    "limit_type": "Per person",
    "annual_limit": 200,
    "used_amount": 0,
-   "remaining_amount": 200,
+   "remaining_amount": null,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -202,7 +202,7 @@
    "limit_type": "Per person",
    "annual_limit": 700,
    "used_amount": 60,
-   "remaining_amount": 640,
+   "remaining_amount": null,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -216,7 +216,7 @@
    "limit_type": "Per person",
    "annual_limit": 1200,
    "used_amount": 0,
-   "remaining_amount": 1200,
+   "remaining_amount": null,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": "2027-03-01"
@@ -230,7 +230,7 @@
    "limit_type": "Per person",
    "annual_limit": 150,
    "used_amount": 0,
-   "remaining_amount": 150,
+   "remaining_amount": null,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -244,7 +244,7 @@
    "limit_type": "Per person",
    "annual_limit": 500,
    "used_amount": 0,
-   "remaining_amount": 500,
+   "remaining_amount": null,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -258,7 +258,7 @@
    "limit_type": "Per person",
    "annual_limit": 500,
    "used_amount": 220,
-   "remaining_amount": 280,
+   "remaining_amount": null,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -272,7 +272,7 @@
    "limit_type": "Per person",
    "annual_limit": 600,
    "used_amount": 600,
-   "remaining_amount": 0,
+   "remaining_amount": null,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -286,7 +286,7 @@
    "limit_type": "Per person",
    "annual_limit": 200,
    "used_amount": 80,
-   "remaining_amount": 120,
+   "remaining_amount": null,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -300,7 +300,7 @@
    "limit_type": "Per person",
    "annual_limit": 500,
    "used_amount": 145,
-   "remaining_amount": 355,
+   "remaining_amount": null,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -314,7 +314,7 @@
    "limit_type": "Per person",
    "annual_limit": 500,
    "used_amount": 260,
-   "remaining_amount": 240,
+   "remaining_amount": null,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -328,7 +328,7 @@
    "limit_type": "Per person",
    "annual_limit": 500,
    "used_amount": 0,
-   "remaining_amount": 500,
+   "remaining_amount": null,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -342,7 +342,7 @@
    "limit_type": "Per person",
    "annual_limit": 250,
    "used_amount": 250,
-   "remaining_amount": 0,
+   "remaining_amount": null,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -356,7 +356,7 @@
    "limit_type": "Per person",
    "annual_limit": 400,
    "used_amount": 90,
-   "remaining_amount": 310,
+   "remaining_amount": null,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -370,7 +370,7 @@
    "limit_type": "Per person",
    "annual_limit": 350,
    "used_amount": 0,
-   "remaining_amount": 350,
+   "remaining_amount": null,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -384,7 +384,7 @@
    "limit_type": "Per person",
    "annual_limit": 200,
    "used_amount": 60,
-   "remaining_amount": 140,
+   "remaining_amount": null,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -680,7 +680,7 @@
    "title": "Getting ready for a hospital stay",
    "summary": "A checklist for the weeks before you go to hospital, including the questions to ask about out-of-pocket costs.",
    "tag": "Hospital",
-   "image_file": "article-hospital-stay.jpg",
+   "image_file": "article-healthy-snacking.jpg",
    "read_minutes": 6,
    "published_date": "2025-03-04",
    "body_file": "article-hospital-stay.md",

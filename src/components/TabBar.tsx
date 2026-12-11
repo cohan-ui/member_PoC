@@ -16,7 +16,7 @@ export function TabBar() {
     <nav className="tabbar" aria-label="Main">
       {tab("/", "home", "Home")}
       {tab("/cover", "shield", "Cover")}
-      <NavLink to="/claim" className="tab tab--claim"><span className="tab__sun"><Sun size={44} /></span><span>Claim</span></NavLink>
+      <NavLink to="/claim" className="tab tab--claim"><span className="tab__sun"><Sun size={80} /></span><span>Claim</span></NavLink>
       {tab("/inbox", "inbox", "Inbox", unread)}
       {tab("/contact", "chat", "Contact")}
     </nav>

@@ -14,9 +14,10 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .splash { display: grid; place-items: center; min-height: 100dvh; padding: 24px; text-align: center; }
 .toast { position: fixed; z-index: 80; left: 50%; transform: translateX(-50%); bottom: calc(var(--tabbar-h) + var(--safe-b) + 56px); width: min(92vw, 400px); background: var(--bg-inverse); color: #fff; padding: 12px 16px; border-radius: var(--radius-xs); font-size: var(--text-sm); }
 
-/* ---------- Logo (temporary wordmark) ---------- */
-.logo { display: inline-flex; align-items: center; gap: 6px; height: 32px; }
-.logo__word { font-weight: 900; font-size: 30px; letter-spacing: -0.5px; line-height: 1; }
+/* ---------- Logo and icons ---------- */
+.logo { display: block; width: 283px; max-width: calc(100vw - 32px); height: auto; }
+.icon { flex: none; display: block; object-fit: contain; }
+.icon--flip { transform: scaleX(-1); }
 
 /* ---------- Header and scroll states ---------- */
 .hdr { position: fixed; z-index: 20; top: 0; left: 50%; transform: translateX(-50%); width: min(100%, 430px); padding-top: var(--safe-t); pointer-events: none; }
@@ -28,7 +29,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
 .home--down .hdr__bar, .home--up .hdr__bar { background: var(--bg-primary); }
 .home--down .hdr__bar { box-shadow: 0 1px 0 var(--border-primary), 0 4px 12px #0000000d; }
-.home--down .hdr__logo, .home--up .hdr__logo { left: 16px; transform: translateX(0) scale(.86); transform-origin: left center; }
+.home--down .hdr__logo, .home--up .hdr__logo { left: 16px; transform: translateX(0) scale(.76); transform-origin: left center; }
 .home--down .hdr__account, .home--up .hdr__account { opacity: 1; transform: none; pointer-events: auto; }
 .home--down .hdr__search { transform: translateY(-100%); opacity: 0; pointer-events: none; }
 .home--up .hdr__search { background: var(--bg-primary); box-shadow: 0 1px 0 var(--border-primary), 0 4px 12px #0000000d; }
@@ -71,12 +72,13 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .dot::after { content: ""; position: absolute; inset: -8px; }
 .dot--on { background: var(--content-primary); }
 
+.welcome__messages .carousel { align-items: flex-start; }
 .welcome__messages .carousel > * { width: 100%; }
 .message { position: relative; display: flex; flex-direction: column; gap: 8px; padding: 12px 16px; background: var(--bg-primary); border-radius: var(--radius-xs); }
 .message h2 { display: flex; align-items: center; gap: 10px; padding-right: 32px; font-size: var(--display-xs); line-height: 36px; font-weight: 700; }
 .message h2 svg { flex: none; }
 .message p { font-size: var(--text-sm); line-height: 20px; padding-bottom: 8px; }
-.message__cta { margin-top: auto; display: flex; justify-content: space-between; align-items: center; padding-top: 8px; border-top: 1px solid var(--border-primary); font-weight: 700; text-decoration: none; }
+.message__cta { display: flex; justify-content: space-between; align-items: center; padding-top: 8px; border-top: 1px solid var(--border-primary); font-weight: 700; text-decoration: none; }
 .message__close { position: absolute; top: 6px; right: 6px; }
 
 /* ---------- Cards shared ---------- */
@@ -127,7 +129,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .tab__badge { position: absolute; top: -6px; left: 18px; min-width: 18px; height: 18px; padding: 0 4px; display: grid; place-items: center; background: var(--cbhs-yellow); border-radius: var(--radius-full); font-size: var(--text-xs); line-height: 1; }
 .tab.active .tab__icon::after { content: ""; position: absolute; left: 8px; right: 8px; bottom: -1px; height: 3px; background: var(--cbhs-yellow); border-radius: 2px; }
 .tab--claim { padding-top: 0; margin-top: -42px; gap: 4px; font-weight: 800; }
-.tab__sun { width: 80px; height: 80px; display: grid; place-items: center; background: var(--bg-inverse); border-radius: 50%; }
+.tab__sun { display: block; width: 80px; height: 80px; border-radius: 50%; }
 
 /* ---------- Sheets ---------- */
 .sheet-layer { position: fixed; inset: 0; z-index: 50; }
@@ -142,7 +144,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 @keyframes rise { from { transform: translate(-50%, 40%); opacity: 0; } }
 @keyframes fade { from { opacity: 0; } }
 
-.claim-btn { display: flex; align-items: center; justify-content: center; gap: 12px; width: 100%; height: 56px; margin: 16px 0 8px; background: var(--bg-inverse); color: #fff; border-radius: var(--radius-xs); font-size: var(--text-xl); font-weight: 700; text-decoration: none; }
+.claim-btn { display: flex; align-items: center; justify-content: center; gap: 4px; width: 100%; height: 56px; margin: 16px 0 8px; background: var(--bg-inverse); color: #fff; border-radius: var(--radius-xs); font-size: var(--text-xl); font-weight: 700; text-decoration: none; }
 .claim-btn:focus-visible { outline-color: var(--cbhs-yellow); outline-offset: -5px; }
 .group { margin-top: 8px; }
 .group__label { margin: 8px 8px; font-size: var(--text-sm); line-height: 20px; font-weight: 700; color: var(--content-secondary); }
