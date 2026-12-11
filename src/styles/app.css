@@ -18,6 +18,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .logo { display: block; width: 283px; max-width: calc(100vw - 32px); height: auto; }
 .icon { flex: none; display: block; object-fit: contain; }
 .icon--flip { transform: scaleX(-1); }
+/* Stand-in or borrowed icon awaiting the real export: flagged in red. */
+.icon--todo { color: #f04438 !important; outline: 2px dashed #f04438; outline-offset: 1px; border-radius: 4px; }
 
 /* ---------- Header and scroll states ---------- */
 .hdr { position: fixed; z-index: 20; top: 0; left: 50%; transform: translateX(-50%); width: min(100%, 430px); padding-top: var(--safe-t); pointer-events: none; }

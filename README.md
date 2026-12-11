@@ -11,7 +11,7 @@ Mobile-first progressive web app built from the Sitback Figma designs ("AI Day C
 | Sign in | Temporary stand-in, designed flow to come |
 | Cover, Claim, Inbox, Contact and all menu destinations | Placeholder pages |
 
-Artwork: the logo, icons and CBHS sun are the Figma exports in `src/assets` (icon file names match `icon_key` in the sheet). Still to come: alert and declined icons (drawn stand-ins) and dedicated icons for physiotherapy, remedial massage and psychology (borrowing the closest icon). Article photos live in `public/articles/` using the file names in the `articles` tab.
+Artwork: the logo, icons and CBHS sun are the Figma exports in `src/assets` (icon file names match `icon_key` in the sheet). Still to come: alert and declined icons (drawn stand-ins) and dedicated icons for physiotherapy, remedial massage and psychology (borrowing the closest icon). These five are flagged in the UI with a red dashed outline (`TODO` in `src/components/Icon.tsx`). Article photos live in `public/articles/` using the file names in the `articles` tab.
 
 ## Run it
 

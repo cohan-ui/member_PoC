@@ -17,9 +17,12 @@ const DRAWN: Record<string, string> = {
 // Categories without their own icon in the export borrow the closest one for now.
 const ALIAS: Record<string, string> = { psychology: "hearts", back: "chevron" };
 
+// Icons still waiting on a proper export. They render with a red marker so they are easy to spot in review.
+const TODO = new Set(["alert", "declined", "physio", "massage", "psychology"]);
+
 export function Icon({ name, size = 24, className = "" }: { name: string; size?: number; className?: string }) {
   const key = ALIAS[name] ?? name;
-  const cls = `icon ${name === "back" ? "icon--flip" : ""} ${className}`;
+  const cls = `icon ${name === "back" ? "icon--flip" : ""} ${TODO.has(name) ? "icon--todo" : ""} ${className}`;
   if (ICONS[key]) return <img className={cls} src={ICONS[key]} width={size} height={size} alt="" aria-hidden="true" />;
   return (
     <svg className={cls} width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
