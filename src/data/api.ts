@@ -10,7 +10,7 @@ import seed from "./seed.json";
 import type { Db, TabName } from "./types";
 
 const API_URL = (import.meta.env.VITE_SHEET_API_URL as string | undefined)?.trim();
-const LOCAL_KEY = "cbhs-poc-local-db-v2";
+const LOCAL_KEY = "cbhs-poc-local-db-v3";
 
 export const isLive = Boolean(API_URL);
 
@@ -27,7 +27,7 @@ function normalise(db: Db): Db {
 function readLocal(): Db {
   try {
     const raw = localStorage.getItem(LOCAL_KEY);
-    if (raw) return JSON.parse(raw) as Db;
+    if (raw) return { ...(structuredClone(seed) as unknown as Db), ...(JSON.parse(raw) as Db) };
   } catch { /* storage unavailable: fall through to seed */ }
   return structuredClone(seed) as unknown as Db;
 }
@@ -44,7 +44,8 @@ export async function loadDb(): Promise<Db> {
   if (!res.ok) throw new Error(`Could not load data (${res.status})`);
   const body = await res.json();
   if (body.error) throw new Error(body.error);
-  return normalise(body as Db);
+  // Tabs the sheet does not have yet (older import) fall back to the bundled copy, so new screens still work.
+  return normalise({ ...(structuredClone(seed) as unknown as Db), ...(body as Db) });
 }
 
 async function post(payload: object) {

@@ -9,7 +9,10 @@ Mobile-first progressive web app built from the Sitback Figma designs ("AI Day C
 | Home (alert, welcome card, marketing carousel, extras usage, recent claims, latest articles) | Built |
 | Home interactions (scroll header, search sheet, account menu, article sheet, dismissals) | Built |
 | Sign in | Temporary stand-in, designed flow to come |
-| Cover, Claim, Inbox, Contact and all menu destinations | Placeholder pages |
+| Cover details, hospital and extras product details | Built |
+| Extras usage (member select) and category details with recent claims | Built |
+| Claims: make a claim (upload, review, lodge), claims history, claim summary | Built. Receipt reading is simulated with sample data |
+| Inbox, Contact, payments, member details and remaining menu destinations | Placeholder pages |
 
 Artwork: the logo, icons and CBHS sun are the Figma exports in `src/assets` (icon file names match `icon_key` in the sheet). Still to come: alert and declined icons (drawn stand-ins) and dedicated icons for physiotherapy, remedial massage and psychology (borrowing the closest icon). These five are flagged in the UI with a red dashed outline (`TODO` in `src/components/Icon.tsx`). Article photos live in `public/articles/` using the file names in the `articles` tab.
 

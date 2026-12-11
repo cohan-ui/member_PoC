@@ -4,6 +4,8 @@ import { useStore } from "./store";
 import { Home } from "./pages/Home";
 import { Login } from "./pages/Login";
 import { Placeholder } from "./pages/Placeholder";
+import { CoverDetails, ExtrasCategory, ExtrasUsage, ProductDetails } from "./pages/Cover";
+import { ClaimSummary, ClaimsHistory, MakeAClaim, ReviewDocument } from "./pages/Claims";
 
 export function App() {
   const { db, member, error } = useStore();
@@ -18,6 +20,15 @@ export function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/login" element={<Navigate to="/" replace />} />
+        <Route path="/cover" element={<CoverDetails />} />
+        <Route path="/cover/hospital" element={<ProductDetails type="hospital" />} />
+        <Route path="/cover/extras-cover" element={<ProductDetails type="extras" />} />
+        <Route path="/extras" element={<ExtrasUsage />} />
+        <Route path="/extras/:id" element={<ExtrasCategory />} />
+        <Route path="/claim" element={<MakeAClaim />} />
+        <Route path="/claim/review" element={<ReviewDocument />} />
+        <Route path="/claims" element={<ClaimsHistory />} />
+        <Route path="/claims/:id" element={<ClaimSummary />} />
         <Route path="*" element={<Placeholder />} />
       </Routes>
     </>

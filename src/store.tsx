@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import { appendRow, loadDb, loadLocalDb } from "./data/api";
-import type { Db, Dismissal, Member } from "./data/types";
+import type { Claim, ClaimItem, Db, Dismissal, Member } from "./data/types";
 
 interface Store {
   db: Db | null;
@@ -9,6 +9,7 @@ interface Store {
   signIn(email: string, password: string): boolean;
   signOut(): void;
   dismiss(type: Dismissal["item_type"], id: string): void;
+  addClaim(claim: Claim, items: ClaimItem[]): void;
 }
 const Ctx = createContext<Store>(null!);
 export const useStore = () => useContext(Ctx);
@@ -49,5 +50,13 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     appendRow("dismissals", row).catch((e) => setError("Could not save to the spreadsheet: " + String(e.message ?? e)));
   }, [member]);
 
-  return <Ctx.Provider value={{ db, member, error, signIn, signOut, dismiss }}>{children}</Ctx.Provider>;
+  const addClaim = useCallback((claim: Claim, items: ClaimItem[]) => {
+    setDb((d) => (d ? { ...d, claims: [...d.claims, claim], claim_items: [...d.claim_items, ...items] } : d));
+    (async () => {
+      await appendRow("claims", claim);
+      for (const item of items) await appendRow("claim_items", item);
+    })().catch((e) => setError("Could not save the claim to the spreadsheet: " + String(e.message ?? e)));
+  }, []);
+
+  return <Ctx.Provider value={{ db, member, error, signIn, signOut, dismiss, addClaim }}>{children}</Ctx.Provider>;
 }

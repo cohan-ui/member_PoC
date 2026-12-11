@@ -77,3 +77,16 @@ export const unreadCount = (db: Db, member: Member) => db.inbox_messages.filter(
 
 export const money = (n: number) => "$" + n.toLocaleString("en-AU", { maximumFractionDigits: n % 1 ? 2 : 0, minimumFractionDigits: n % 1 ? 2 : 0 });
 export const shortDate = (iso: string) => { const [y, m, dd] = iso.slice(0, 10).split("-"); return `${dd}/${m}/${y}`; };
+
+export const money2 = (n: number | null | undefined) => (n == null ? "—" : "$" + n.toLocaleString("en-AU", { minimumFractionDigits: 2, maximumFractionDigits: 2 }));
+export const fullName = (m: Member | undefined) => (m ? `${m.preferred_name} ${m.last_name}` : "—");
+export const longDate = (iso: string) => d(iso).toLocaleDateString("en-AU", { day: "numeric", month: "long", year: "numeric" });
+export const policyMembers = (db: Db, policyId: string) => db.members.filter((m) => m.policy_id === policyId);
+export const policyClaims = (db: Db, policyId: string) => db.claims.filter((c) => c.policy_id === policyId).sort((a, b) => b.lodged_date.localeCompare(a.lodged_date));
+/** "February" for the current year, "December 2023" otherwise. */
+export function monthLabel(iso: string, today: Date): string {
+  const dt = d(iso);
+  const month = dt.toLocaleDateString("en-AU", { month: "long" });
+  return dt.getFullYear() === today.getFullYear() ? month : `${month} ${dt.getFullYear()}`;
+}
+export const claimDateLine = (c: Claim) => (c.processed_date ? { label: "Claim processed", date: c.processed_date } : { label: "Claim lodged", date: c.lodged_date });

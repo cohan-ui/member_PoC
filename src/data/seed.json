@@ -9,6 +9,7 @@
    "hospital_product": "Prestige (Gold)",
    "hospital_excess": 500,
    "extras_product": "Top Extras",
+   "extras_cover_type": "Variable cover",
    "policy_start_date": "2019-03-01",
    "benefit_year_start": "2026-01-01",
    "benefit_year_end": "2026-12-31",
@@ -28,6 +29,7 @@
    "hospital_product": "Active Hospital (Silver Plus)",
    "hospital_excess": 750,
    "extras_product": "Essential Extras",
+   "extras_cover_type": "Fixed cover",
    "policy_start_date": "2024-08-15",
    "benefit_year_start": "2026-01-01",
    "benefit_year_end": "2026-12-31",
@@ -42,6 +44,7 @@
  "members": [
   {
    "member_id": "M001",
+   "member_number": "1023406789",
    "policy_id": "P001",
    "role": "Primary adult",
    "first_name": "Samantha",
@@ -61,6 +64,7 @@
   },
   {
    "member_id": "M002",
+   "member_number": "1023406790",
    "policy_id": "P001",
    "role": "Secondary adult",
    "first_name": "Alex",
@@ -80,6 +84,7 @@
   },
   {
    "member_id": "M003",
+   "member_number": "1023406791",
    "policy_id": "P001",
    "role": "Dependant",
    "first_name": "Mia",
@@ -99,6 +104,7 @@
   },
   {
    "member_id": "M004",
+   "member_number": "1023406792",
    "policy_id": "P001",
    "role": "Dependant",
    "first_name": "Leo",
@@ -118,6 +124,7 @@
   },
   {
    "member_id": "M005",
+   "member_number": "1047711203",
    "policy_id": "P002",
    "role": "Primary adult",
    "first_name": "Jordan",
@@ -146,7 +153,7 @@
    "limit_type": "Per person",
    "annual_limit": 500,
    "used_amount": 450,
-   "remaining_amount": null,
+   "remaining_amount": 50,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -160,7 +167,7 @@
    "limit_type": "Per person",
    "annual_limit": 500,
    "used_amount": 50,
-   "remaining_amount": null,
+   "remaining_amount": 450,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -174,7 +181,7 @@
    "limit_type": "Per person",
    "annual_limit": 300,
    "used_amount": 0,
-   "remaining_amount": null,
+   "remaining_amount": 300,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -188,7 +195,7 @@
    "limit_type": "Per person",
    "annual_limit": 200,
    "used_amount": 0,
-   "remaining_amount": null,
+   "remaining_amount": 200,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -202,7 +209,7 @@
    "limit_type": "Per person",
    "annual_limit": 700,
    "used_amount": 60,
-   "remaining_amount": null,
+   "remaining_amount": 640,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -216,7 +223,7 @@
    "limit_type": "Per person",
    "annual_limit": 1200,
    "used_amount": 0,
-   "remaining_amount": null,
+   "remaining_amount": 1200,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": "2027-03-01"
@@ -230,7 +237,7 @@
    "limit_type": "Per person",
    "annual_limit": 150,
    "used_amount": 0,
-   "remaining_amount": null,
+   "remaining_amount": 150,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -244,7 +251,7 @@
    "limit_type": "Per person",
    "annual_limit": 500,
    "used_amount": 0,
-   "remaining_amount": null,
+   "remaining_amount": 500,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -258,7 +265,7 @@
    "limit_type": "Per person",
    "annual_limit": 500,
    "used_amount": 220,
-   "remaining_amount": null,
+   "remaining_amount": 280,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -272,7 +279,7 @@
    "limit_type": "Per person",
    "annual_limit": 600,
    "used_amount": 600,
-   "remaining_amount": null,
+   "remaining_amount": 0,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -286,7 +293,7 @@
    "limit_type": "Per person",
    "annual_limit": 200,
    "used_amount": 80,
-   "remaining_amount": null,
+   "remaining_amount": 120,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -300,7 +307,7 @@
    "limit_type": "Per person",
    "annual_limit": 500,
    "used_amount": 145,
-   "remaining_amount": null,
+   "remaining_amount": 355,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -314,7 +321,7 @@
    "limit_type": "Per person",
    "annual_limit": 500,
    "used_amount": 260,
-   "remaining_amount": null,
+   "remaining_amount": 240,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -328,7 +335,7 @@
    "limit_type": "Per person",
    "annual_limit": 500,
    "used_amount": 0,
-   "remaining_amount": null,
+   "remaining_amount": 500,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -342,7 +349,7 @@
    "limit_type": "Per person",
    "annual_limit": 250,
    "used_amount": 250,
-   "remaining_amount": null,
+   "remaining_amount": 0,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -356,7 +363,7 @@
    "limit_type": "Per person",
    "annual_limit": 400,
    "used_amount": 90,
-   "remaining_amount": null,
+   "remaining_amount": 310,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -370,7 +377,7 @@
    "limit_type": "Per person",
    "annual_limit": 350,
    "used_amount": 0,
-   "remaining_amount": null,
+   "remaining_amount": 350,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -384,7 +391,7 @@
    "limit_type": "Per person",
    "annual_limit": 200,
    "used_amount": 60,
-   "remaining_amount": null,
+   "remaining_amount": 140,
    "period_start": "2026-01-01",
    "period_end": "2026-12-31",
    "waiting_period_ends": null
@@ -936,6 +943,673 @@
    "group_name": "Support",
    "show_in": "search",
    "sort_order": 8
+  }
+ ],
+ "claim_items": [
+  {
+   "item_id": "CI001",
+   "claim_id": "C001",
+   "item_description": "Day surgery theatre fee",
+   "provider_charge": 1650,
+   "benefit_paid": null
+  },
+  {
+   "item_id": "CI002",
+   "claim_id": "C001",
+   "item_description": "Accommodation (same day)",
+   "provider_charge": 830,
+   "benefit_paid": null
+  },
+  {
+   "item_id": "CI003",
+   "claim_id": "C002",
+   "item_description": "Physiotherapy consultation (505)",
+   "provider_charge": 95,
+   "benefit_paid": 60
+  },
+  {
+   "item_id": "CI004",
+   "claim_id": "C003",
+   "item_description": "Frames (110)",
+   "provider_charge": 250,
+   "benefit_paid": 250
+  },
+  {
+   "item_id": "CI005",
+   "claim_id": "C003",
+   "item_description": "Single vision lenses (212)",
+   "provider_charge": 370,
+   "benefit_paid": 200
+  },
+  {
+   "item_id": "CI006",
+   "claim_id": "C004",
+   "item_description": "Periodic oral examination (012)",
+   "provider_charge": 70,
+   "benefit_paid": 60
+  },
+  {
+   "item_id": "CI007",
+   "claim_id": "C004",
+   "item_description": "Scale and clean (114)",
+   "provider_charge": 140,
+   "benefit_paid": 110
+  },
+  {
+   "item_id": "CI008",
+   "claim_id": "C004",
+   "item_description": "Fluoride treatment (121)",
+   "provider_charge": 100,
+   "benefit_paid": 50
+  },
+  {
+   "item_id": "CI009",
+   "claim_id": "C005",
+   "item_description": "Frames (110)",
+   "provider_charge": 180,
+   "benefit_paid": 160
+  },
+  {
+   "item_id": "CI010",
+   "claim_id": "C005",
+   "item_description": "Single vision lenses (212)",
+   "provider_charge": 160,
+   "benefit_paid": 100
+  },
+  {
+   "item_id": "CI011",
+   "claim_id": "C006",
+   "item_description": "Comprehensive oral examination (011)",
+   "provider_charge": 90,
+   "benefit_paid": 70
+  },
+  {
+   "item_id": "CI012",
+   "claim_id": "C006",
+   "item_description": "Scale and clean (114)",
+   "provider_charge": 100,
+   "benefit_paid": 75
+  },
+  {
+   "item_id": "CI013",
+   "claim_id": "C007",
+   "item_description": "Physiotherapy consultation (505)",
+   "provider_charge": 95,
+   "benefit_paid": 0
+  },
+  {
+   "item_id": "CI014",
+   "claim_id": "C010",
+   "item_description": "Periodic oral examination (012)",
+   "provider_charge": 85,
+   "benefit_paid": 50
+  },
+  {
+   "item_id": "CI015",
+   "claim_id": "C008",
+   "item_description": "Frames (110)",
+   "provider_charge": 260,
+   "benefit_paid": 180
+  },
+  {
+   "item_id": "CI016",
+   "claim_id": "C008",
+   "item_description": "Single vision lenses (212)",
+   "provider_charge": 150,
+   "benefit_paid": 70
+  },
+  {
+   "item_id": "CI017",
+   "claim_id": "C009",
+   "item_description": "Scale and clean (114)",
+   "provider_charge": 140,
+   "benefit_paid": null
+  }
+ ],
+ "service_categories": [
+  {
+   "service_category": "Optical",
+   "icon_key": "eye",
+   "description": "Prescription glasses, lenses and contact lenses from a recognised provider."
+  },
+  {
+   "service_category": "General Dental",
+   "icon_key": "dental",
+   "description": "Check-ups, scale and clean, fillings and other routine dental care."
+  },
+  {
+   "service_category": "Major Dental",
+   "icon_key": "dental",
+   "description": "Crowns, bridges, dentures, root canal and other complex dental treatment."
+  },
+  {
+   "service_category": "Dietary",
+   "icon_key": "dietary",
+   "description": "Consultations with a recognised dietitian."
+  },
+  {
+   "service_category": "Healthier Lifestyle",
+   "icon_key": "lifestyle",
+   "description": "Approved health programs such as quit smoking and weight management."
+  },
+  {
+   "service_category": "Physiotherapy",
+   "icon_key": "physio",
+   "description": "Consultations and treatment with a recognised physiotherapist."
+  },
+  {
+   "service_category": "Remedial Massage",
+   "icon_key": "massage",
+   "description": "Remedial massage from a recognised provider."
+  },
+  {
+   "service_category": "Psychology",
+   "icon_key": "psychology",
+   "description": "Consultations with a registered psychologist."
+  }
+ ],
+ "cover_benefits": [
+  {
+   "benefit_id": "CB001",
+   "product_type": "hospital",
+   "product_name": "Prestige (Gold)",
+   "benefit_name": "Emergency ambulance transport",
+   "description": "Covered as a private patient in a private or public hospital. Waiting periods and your excess may apply.",
+   "is_included": true,
+   "is_key": true,
+   "sort_order": 1
+  },
+  {
+   "benefit_id": "CB002",
+   "product_type": "hospital",
+   "product_name": "Prestige (Gold)",
+   "benefit_name": "Accident related treatment after joining",
+   "description": "Covered as a private patient in a private or public hospital. Waiting periods and your excess may apply.",
+   "is_included": true,
+   "is_key": true,
+   "sort_order": 2
+  },
+  {
+   "benefit_id": "CB003",
+   "product_type": "hospital",
+   "product_name": "Prestige (Gold)",
+   "benefit_name": "Heart and vascular system",
+   "description": "Covered as a private patient in a private or public hospital. Waiting periods and your excess may apply.",
+   "is_included": true,
+   "is_key": true,
+   "sort_order": 3
+  },
+  {
+   "benefit_id": "CB004",
+   "product_type": "hospital",
+   "product_name": "Prestige (Gold)",
+   "benefit_name": "Bone, joint and muscle",
+   "description": "Covered as a private patient in a private or public hospital. Waiting periods and your excess may apply.",
+   "is_included": true,
+   "is_key": true,
+   "sort_order": 4
+  },
+  {
+   "benefit_id": "CB005",
+   "product_type": "hospital",
+   "product_name": "Prestige (Gold)",
+   "benefit_name": "Hospital psychiatric services",
+   "description": "Covered as a private patient in a private or public hospital. Waiting periods and your excess may apply.",
+   "is_included": true,
+   "is_key": true,
+   "sort_order": 5
+  },
+  {
+   "benefit_id": "CB006",
+   "product_type": "hospital",
+   "product_name": "Prestige (Gold)",
+   "benefit_name": "Rehabilitation",
+   "description": "Covered as a private patient in a private or public hospital. Waiting periods and your excess may apply.",
+   "is_included": true,
+   "is_key": true,
+   "sort_order": 6
+  },
+  {
+   "benefit_id": "CB007",
+   "product_type": "hospital",
+   "product_name": "Prestige (Gold)",
+   "benefit_name": "Ear, nose and throat",
+   "description": "Covered as a private patient in a private or public hospital. Waiting periods and your excess may apply.",
+   "is_included": true,
+   "is_key": false,
+   "sort_order": 7
+  },
+  {
+   "benefit_id": "CB008",
+   "product_type": "hospital",
+   "product_name": "Prestige (Gold)",
+   "benefit_name": "Digestive system",
+   "description": "Covered as a private patient in a private or public hospital. Waiting periods and your excess may apply.",
+   "is_included": true,
+   "is_key": false,
+   "sort_order": 8
+  },
+  {
+   "benefit_id": "CB009",
+   "product_type": "hospital",
+   "product_name": "Prestige (Gold)",
+   "benefit_name": "Chemotherapy, radiotherapy and immunotherapy",
+   "description": "Covered as a private patient in a private or public hospital. Waiting periods and your excess may apply.",
+   "is_included": true,
+   "is_key": false,
+   "sort_order": 9
+  },
+  {
+   "benefit_id": "CB010",
+   "product_type": "hospital",
+   "product_name": "Prestige (Gold)",
+   "benefit_name": "Palliative care",
+   "description": "Covered as a private patient in a private or public hospital. Waiting periods and your excess may apply.",
+   "is_included": true,
+   "is_key": false,
+   "sort_order": 10
+  },
+  {
+   "benefit_id": "CB011",
+   "product_type": "hospital",
+   "product_name": "Prestige (Gold)",
+   "benefit_name": "Cosmetic surgery",
+   "description": "Not covered on this product. If you have this treatment you will not receive a benefit from CBHS.",
+   "is_included": false,
+   "is_key": true,
+   "sort_order": 11
+  },
+  {
+   "benefit_id": "CB012",
+   "product_type": "hospital",
+   "product_name": "Prestige (Gold)",
+   "benefit_name": "Out-of-hospital medical services",
+   "description": "Not covered on this product. If you have this treatment you will not receive a benefit from CBHS.",
+   "is_included": false,
+   "is_key": true,
+   "sort_order": 12
+  },
+  {
+   "benefit_id": "CB013",
+   "product_type": "hospital",
+   "product_name": "Active Hospital (Silver Plus)",
+   "benefit_name": "Emergency ambulance transport",
+   "description": "Covered as a private patient in a private or public hospital. Waiting periods and your excess may apply.",
+   "is_included": true,
+   "is_key": true,
+   "sort_order": 13
+  },
+  {
+   "benefit_id": "CB014",
+   "product_type": "hospital",
+   "product_name": "Active Hospital (Silver Plus)",
+   "benefit_name": "Accident related treatment after joining",
+   "description": "Covered as a private patient in a private or public hospital. Waiting periods and your excess may apply.",
+   "is_included": true,
+   "is_key": true,
+   "sort_order": 14
+  },
+  {
+   "benefit_id": "CB015",
+   "product_type": "hospital",
+   "product_name": "Active Hospital (Silver Plus)",
+   "benefit_name": "Heart and vascular system",
+   "description": "Covered as a private patient in a private or public hospital. Waiting periods and your excess may apply.",
+   "is_included": true,
+   "is_key": true,
+   "sort_order": 15
+  },
+  {
+   "benefit_id": "CB016",
+   "product_type": "hospital",
+   "product_name": "Active Hospital (Silver Plus)",
+   "benefit_name": "Bone, joint and muscle",
+   "description": "Covered as a private patient in a private or public hospital. Waiting periods and your excess may apply.",
+   "is_included": true,
+   "is_key": true,
+   "sort_order": 16
+  },
+  {
+   "benefit_id": "CB017",
+   "product_type": "hospital",
+   "product_name": "Active Hospital (Silver Plus)",
+   "benefit_name": "Hospital psychiatric services",
+   "description": "Covered as a private patient in a private or public hospital. Waiting periods and your excess may apply.",
+   "is_included": true,
+   "is_key": true,
+   "sort_order": 17
+  },
+  {
+   "benefit_id": "CB018",
+   "product_type": "hospital",
+   "product_name": "Active Hospital (Silver Plus)",
+   "benefit_name": "Rehabilitation",
+   "description": "Covered as a private patient in a private or public hospital. Waiting periods and your excess may apply.",
+   "is_included": true,
+   "is_key": true,
+   "sort_order": 18
+  },
+  {
+   "benefit_id": "CB019",
+   "product_type": "hospital",
+   "product_name": "Active Hospital (Silver Plus)",
+   "benefit_name": "Ear, nose and throat",
+   "description": "Covered as a private patient in a private or public hospital. Waiting periods and your excess may apply.",
+   "is_included": true,
+   "is_key": false,
+   "sort_order": 19
+  },
+  {
+   "benefit_id": "CB020",
+   "product_type": "hospital",
+   "product_name": "Active Hospital (Silver Plus)",
+   "benefit_name": "Digestive system",
+   "description": "Covered as a private patient in a private or public hospital. Waiting periods and your excess may apply.",
+   "is_included": true,
+   "is_key": false,
+   "sort_order": 20
+  },
+  {
+   "benefit_id": "CB021",
+   "product_type": "hospital",
+   "product_name": "Active Hospital (Silver Plus)",
+   "benefit_name": "Chemotherapy, radiotherapy and immunotherapy",
+   "description": "Covered as a private patient in a private or public hospital. Waiting periods and your excess may apply.",
+   "is_included": true,
+   "is_key": false,
+   "sort_order": 21
+  },
+  {
+   "benefit_id": "CB022",
+   "product_type": "hospital",
+   "product_name": "Active Hospital (Silver Plus)",
+   "benefit_name": "Palliative care",
+   "description": "Covered as a private patient in a private or public hospital. Waiting periods and your excess may apply.",
+   "is_included": true,
+   "is_key": false,
+   "sort_order": 22
+  },
+  {
+   "benefit_id": "CB023",
+   "product_type": "hospital",
+   "product_name": "Active Hospital (Silver Plus)",
+   "benefit_name": "Pregnancy and birth",
+   "description": "Not covered on this product. If you have this treatment you will not receive a benefit from CBHS.",
+   "is_included": false,
+   "is_key": true,
+   "sort_order": 23
+  },
+  {
+   "benefit_id": "CB024",
+   "product_type": "hospital",
+   "product_name": "Active Hospital (Silver Plus)",
+   "benefit_name": "Assisted reproductive services",
+   "description": "Not covered on this product. If you have this treatment you will not receive a benefit from CBHS.",
+   "is_included": false,
+   "is_key": true,
+   "sort_order": 24
+  },
+  {
+   "benefit_id": "CB025",
+   "product_type": "hospital",
+   "product_name": "Active Hospital (Silver Plus)",
+   "benefit_name": "Joint replacements",
+   "description": "Not covered on this product. If you have this treatment you will not receive a benefit from CBHS.",
+   "is_included": false,
+   "is_key": true,
+   "sort_order": 25
+  },
+  {
+   "benefit_id": "CB026",
+   "product_type": "hospital",
+   "product_name": "Active Hospital (Silver Plus)",
+   "benefit_name": "Weight loss surgery",
+   "description": "Not covered on this product. If you have this treatment you will not receive a benefit from CBHS.",
+   "is_included": false,
+   "is_key": true,
+   "sort_order": 26
+  },
+  {
+   "benefit_id": "CB027",
+   "product_type": "hospital",
+   "product_name": "Active Hospital (Silver Plus)",
+   "benefit_name": "Cataracts",
+   "description": "Not covered on this product. If you have this treatment you will not receive a benefit from CBHS.",
+   "is_included": false,
+   "is_key": true,
+   "sort_order": 27
+  },
+  {
+   "benefit_id": "CB028",
+   "product_type": "extras",
+   "product_name": "Top Extras",
+   "benefit_name": "Preventative and general dental",
+   "description": "Benefits are paid up to your annual limit. Waiting periods may apply.",
+   "is_included": true,
+   "is_key": true,
+   "sort_order": 28
+  },
+  {
+   "benefit_id": "CB029",
+   "product_type": "extras",
+   "product_name": "Top Extras",
+   "benefit_name": "Optical",
+   "description": "Benefits are paid up to your annual limit. Waiting periods may apply.",
+   "is_included": true,
+   "is_key": true,
+   "sort_order": 29
+  },
+  {
+   "benefit_id": "CB030",
+   "product_type": "extras",
+   "product_name": "Top Extras",
+   "benefit_name": "Physio, chiro, remedial massage and more",
+   "description": "Benefits are paid up to your annual limit. Waiting periods may apply.",
+   "is_included": true,
+   "is_key": true,
+   "sort_order": 30
+  },
+  {
+   "benefit_id": "CB031",
+   "product_type": "extras",
+   "product_name": "Top Extras",
+   "benefit_name": "Health checks and health management",
+   "description": "Benefits are paid up to your annual limit. Waiting periods may apply.",
+   "is_included": true,
+   "is_key": true,
+   "sort_order": 31
+  },
+  {
+   "benefit_id": "CB032",
+   "product_type": "extras",
+   "product_name": "Top Extras",
+   "benefit_name": "Dietary",
+   "description": "Benefits are paid up to your annual limit. Waiting periods may apply.",
+   "is_included": true,
+   "is_key": true,
+   "sort_order": 32
+  },
+  {
+   "benefit_id": "CB033",
+   "product_type": "extras",
+   "product_name": "Top Extras",
+   "benefit_name": "Pharmacy",
+   "description": "Benefits are paid up to your annual limit. Waiting periods may apply.",
+   "is_included": true,
+   "is_key": false,
+   "sort_order": 33
+  },
+  {
+   "benefit_id": "CB034",
+   "product_type": "extras",
+   "product_name": "Top Extras",
+   "benefit_name": "Podiatry",
+   "description": "Benefits are paid up to your annual limit. Waiting periods may apply.",
+   "is_included": true,
+   "is_key": false,
+   "sort_order": 34
+  },
+  {
+   "benefit_id": "CB035",
+   "product_type": "extras",
+   "product_name": "Top Extras",
+   "benefit_name": "Cosmetic dental treatment",
+   "description": "Not covered on this product.",
+   "is_included": false,
+   "is_key": true,
+   "sort_order": 35
+  },
+  {
+   "benefit_id": "CB036",
+   "product_type": "extras",
+   "product_name": "Top Extras",
+   "benefit_name": "Services without a recognised provider",
+   "description": "Not covered on this product.",
+   "is_included": false,
+   "is_key": true,
+   "sort_order": 36
+  },
+  {
+   "benefit_id": "CB037",
+   "product_type": "extras",
+   "product_name": "Essential Extras",
+   "benefit_name": "Preventative and general dental",
+   "description": "Benefits are paid up to your annual limit. Waiting periods may apply.",
+   "is_included": true,
+   "is_key": true,
+   "sort_order": 37
+  },
+  {
+   "benefit_id": "CB038",
+   "product_type": "extras",
+   "product_name": "Essential Extras",
+   "benefit_name": "Optical",
+   "description": "Benefits are paid up to your annual limit. Waiting periods may apply.",
+   "is_included": true,
+   "is_key": true,
+   "sort_order": 38
+  },
+  {
+   "benefit_id": "CB039",
+   "product_type": "extras",
+   "product_name": "Essential Extras",
+   "benefit_name": "Physio, chiro, remedial massage and more",
+   "description": "Benefits are paid up to your annual limit. Waiting periods may apply.",
+   "is_included": true,
+   "is_key": true,
+   "sort_order": 39
+  },
+  {
+   "benefit_id": "CB040",
+   "product_type": "extras",
+   "product_name": "Essential Extras",
+   "benefit_name": "Health checks and health management",
+   "description": "Benefits are paid up to your annual limit. Waiting periods may apply.",
+   "is_included": true,
+   "is_key": true,
+   "sort_order": 40
+  },
+  {
+   "benefit_id": "CB041",
+   "product_type": "extras",
+   "product_name": "Essential Extras",
+   "benefit_name": "Dietary",
+   "description": "Benefits are paid up to your annual limit. Waiting periods may apply.",
+   "is_included": true,
+   "is_key": true,
+   "sort_order": 41
+  },
+  {
+   "benefit_id": "CB042",
+   "product_type": "extras",
+   "product_name": "Essential Extras",
+   "benefit_name": "Pharmacy",
+   "description": "Benefits are paid up to your annual limit. Waiting periods may apply.",
+   "is_included": true,
+   "is_key": false,
+   "sort_order": 42
+  },
+  {
+   "benefit_id": "CB043",
+   "product_type": "extras",
+   "product_name": "Essential Extras",
+   "benefit_name": "Podiatry",
+   "description": "Benefits are paid up to your annual limit. Waiting periods may apply.",
+   "is_included": true,
+   "is_key": false,
+   "sort_order": 43
+  },
+  {
+   "benefit_id": "CB044",
+   "product_type": "extras",
+   "product_name": "Essential Extras",
+   "benefit_name": "Orthodontia",
+   "description": "Not covered on this product.",
+   "is_included": false,
+   "is_key": true,
+   "sort_order": 44
+  },
+  {
+   "benefit_id": "CB045",
+   "product_type": "extras",
+   "product_name": "Essential Extras",
+   "benefit_name": "Major dental",
+   "description": "Not covered on this product.",
+   "is_included": false,
+   "is_key": true,
+   "sort_order": 45
+  },
+  {
+   "benefit_id": "CB046",
+   "product_type": "extras",
+   "product_name": "Essential Extras",
+   "benefit_name": "Psychology",
+   "description": "Not covered on this product.",
+   "is_included": false,
+   "is_key": true,
+   "sort_order": 46
+  },
+  {
+   "benefit_id": "CB047",
+   "product_type": "extras",
+   "product_name": "Essential Extras",
+   "benefit_name": "Hearing aids",
+   "description": "Not covered on this product.",
+   "is_included": false,
+   "is_key": true,
+   "sort_order": 47
+  }
+ ],
+ "documents": [
+  {
+   "document_id": "DOC001",
+   "product_type": "hospital",
+   "title": "Product Fact Sheet",
+   "file_url": null
+  },
+  {
+   "document_id": "DOC002",
+   "product_type": "hospital",
+   "title": "Policy Booklet",
+   "file_url": null
+  },
+  {
+   "document_id": "DOC003",
+   "product_type": "hospital",
+   "title": "Private Health Insurance Statement",
+   "file_url": null
+  },
+  {
+   "document_id": "DOC004",
+   "product_type": "extras",
+   "title": "Product Fact Sheet",
+   "file_url": null
+  },
+  {
+   "document_id": "DOC005",
+   "product_type": "extras",
+   "title": "Private Health Insurance Statement",
+   "file_url": null
   }
  ],
  "settings": [

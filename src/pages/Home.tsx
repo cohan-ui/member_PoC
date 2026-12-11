@@ -6,7 +6,8 @@ import { Icon, Logo } from "../components/Icon";
 import { SearchSheet } from "../components/SearchSheet";
 import { TabBar } from "../components/TabBar";
 import { activeAlerts, activeMessages, currentLimits, getToday, greeting, money, recentClaims, remaining, selectHomeExtras, settingNumber, shortDate } from "../data/selectors";
-import type { Article, Claim } from "../data/types";
+import type { Article } from "../data/types";
+import { STATUS_ICON } from "../components/ClaimCard";
 import { useStore } from "../store";
 
 type ScrollMode = "top" | "down" | "up";
@@ -52,7 +53,6 @@ function Carousel({ label, children, className }: { label: string; children: Rea
   );
 }
 
-const STATUS_ICON: Record<Claim["status"], string> = { Processing: "clock", Paid: "paid", Declined: "declined", "More info needed": "alert" };
 
 export function Home() {
   const { db, member, dismiss } = useStore();
@@ -117,7 +117,7 @@ export function Home() {
             {extras.map((l) => {
               const left = remaining(l);
               return (
-                <Link key={l.limit_id} to="/extras" className="tile">
+                <Link key={l.limit_id} to={`/extras/${l.limit_id}`} className="tile">
                   <span className="tile__top"><span className="tile__name">{l.service_category}</span><Icon name={l.icon_key} size={32} /></span>
                   <span className="tile__amount">{money(left)}</span>
                   <span className="bar" aria-hidden="true"><span className={l.used_amount > 0 ? "bar__fill" : "bar__fill bar__fill--full"} style={{ width: `${l.annual_limit ? (left / l.annual_limit) * 100 : 0}%` }} /></span>
@@ -132,7 +132,7 @@ export function Home() {
           <div className="card-head"><h2 id="claims-h">Recent claims</h2><Link to="/claims">View all<span className="sr-only"> claims</span></Link></div>
           {claims.length === 0 && <p className="muted">You haven’t made any claims yet.</p>}
           {claims.map((c) => (
-            <Link key={c.claim_id} to="/claims" className="claim">
+            <Link key={c.claim_id} to={`/claims/${c.claim_id}`} className="claim">
               <span className="claim__head"><Icon name={c.claim_type === "Hospital" ? "hospital" : "extras"} size={32} /><span className="claim__type">{c.claim_type}</span><Icon name="chevron" size={28} /></span>
               <span className="claim__date">{c.processed_date ? `Claim processed ${shortDate(c.processed_date)}` : `Claim lodged ${shortDate(c.lodged_date)}`}</span>
               <span className="claim__foot"><span className="claim__provider">{c.provider_name}</span><span className="claim__status"><Icon name={STATUS_ICON[c.status]} />{c.status}</span></span>

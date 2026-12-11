@@ -6,7 +6,7 @@
  * POST -> { action: "append", tab, row }  or  { action: "update", tab, idField, id, patch }
  */
 var SKIP_TABS = ["README", "lookups"];
-var WRITABLE_TABS = ["dismissals", "claims", "extras_limits", "inbox_messages", "members"];
+var WRITABLE_TABS = ["dismissals", "claims", "claim_items", "extras_limits", "inbox_messages", "members"];
 
 function doGet() {
   var ss = SpreadsheetApp.getActiveSpreadsheet();
